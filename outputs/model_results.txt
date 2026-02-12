@@ -1,0 +1,13 @@
+Yes Bank Stock Price Prediction - Model Results
+
+Linear Regression Results:
+MAE: 5.463497522263473e-14
+RMSE: 8.018159672993056e-14
+R2 Score: 1.0
+
+Random Forest Results:
+MAE: 12.527217567567543
+RMSE: 20.07669201786828
+R2 Score: 0.9754507508813977
+
+Final Model Selected: Linear Regression
